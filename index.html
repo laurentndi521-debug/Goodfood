@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="styles/styles.css ">
+    
+</head>
+    <body class="overflow-hidden h-screen">
+        <!-- Header -->
+         <header class="flex items-center border-b-1 border-gray-200 bg-gray-100 lg:bg-white">
+            <!-- First div -->
+            <div class="flex items-center gap-x-2 border-gray-200 p-6 lg:bg-gray-100 w-[20%] lg:w-[17%] lg:border-r-1 ">
+                <p class="bg-indigo-500 font-bold text-white border-1 rounded-[50%] px-3 py-1">G</p>
+                <p class="hidden lg:inline-block text-indigo-500 font-bold text-lg">GOODFOOD</p>
+            </div>
+
+            <!-- Second div -->
+            <div class="w-[80%] flex justify-between items-center px-2">
+                <div class="flex items-center w-[50%] px-4">
+                    <input class="bg-gray-100 border-black rounded-lg px-2 py-1 border-1 lg:border-gray-200 active:outline outline-indigo-500 outline-offset-2 lg:w-full" type="text" placeholder="Search">
+                    <img class="-ml-6 cursor-pointer" src="assets/images/Icon.png" alt="search">
+                </div>
+                <div class="hidden lg:flex justify-evenly items-center w-[30%]">
+                    <img class="animate-spin [anime] bg-yellow-200 rounded-full p-2" src="assets/images/Emoticon.png" alt="">
+                    <p class="-ml-4">Delicious Burger</p>
+                    <img class="cursor-pointer -ml-4 mt-2"  src="assets/images/chevron_down.png" alt="">
+                    <img class="cursor-pointer relative" src="assets/images/Notif Icon.png" alt="">
+                    <span class="absolute right-19  top-7 bg-red-500 h-2 w-2 rounded-full"></span>
+                    <span class="absolute right-19 top-7 ring-2 ring-white h-2 w-2 rounded-full animate-ping"></span>
+                </div>
+
+                <!-- Hidden menu button -->
+                <div class=" lg:hidden">
+                    <img src="assets/images/icons8-menu-50 (1).png" alt="" id="menu-button">
+                </div>
+            </div>
+
+            <!-- Hidden Menu -->
+            <nav class="z-10 hidden absolute top-20 -left-1 bg-gray-100 w-[100vw]">
+                    <ul class="space-y-4 text-center">
+                        <li class="font-bold">MENU</li>
+                        <li>Dashboard</li>
+                        <li>Food Order</li>
+                        <li>Manage Menu</li>
+                        <li class="mb-8">Customer Reviews</li>
+                        <li class="font-bold">OTHERS</li>
+                        <li>Settings</li>
+                        <li>Payments</li>
+                        <li>Accounts</li>
+                        <li>Help</li>
+                    </ul>
+            </nav>
+         </header>
+
+
+         <!-- Main -->
+         <main class="flex h-210 lg:h-screen overflow-auto overflow-x-hidden">
+            <!-- First Section -->
+            <section class="hidden lg:inline-block w-[17%] bg-gray-100 text-gray-500 lg:h-220">
+                 <div class="p-6 space-y-4">
+                    <p>MENU</p>
+                    <div class="flex items-center gap-x-2 text-indigo-500 bg-indigo-100 pr-6 py-1 cursor-pointer hover:scale-115 transition-transform">
+                        <img src="assets/images/Chart.png" alt="">
+                        <p class="text-[15px]">Dashboard</p>
+                    </div>
+                    <div class="flex items-center gap-x-2  pr-6  cursor-pointer hover:scale-115 transition-transform">
+                        <img  src="assets/images/Buy.png" alt="">
+                        <p class="text-[15px]">Food Orders</p>
+                    </div>
+                    <div class="flex items-center gap-x-2  pr-6 cursor-pointer hover:scale-115 transition-transform">
+                        <img  src="assets/images/Document.png" alt="">
+                        <p class="text-[15px]">Manage Menu</p>
+                    </div>
+                    <div class="flex items-center gap-x-2  pr-6 cursor-pointer hover:scale-115 transition-transform">
+                        <img  src="assets/images/Chat.png" alt="">
+                        <p class="text-[15px]">Customer Review</p>
+                    </div>
+                </div>
+
+                <div class="p-6 space-y-4">
+                    <p>OTHERS</p>
+                    <div class="flex items-center gap-x-2  pr-6 cursor-pointer hover:scale-115 transition-transform">
+                        <img  src="assets/images/Setting.png" alt="">
+                        <p class="text-[15px]">Settings</p>
+                    </div>
+                    <div class="flex items-center gap-x-2  pr-6 cursor-pointer hover:scale-115 transition-transform">
+                        <img  src="assets/images/Wallet.png" alt="">
+                        <p class="text-[15px]">Payments</p>
+                    </div>
+                    <div class="flex items-center gap-x-2  pr-6 cursor-pointer hover:scale-115 transition-transform">
+                        <img  src="assets/images/Profile.png" alt="">
+                        <p class="text-[15px]">Accounts</p>
+                    </div>
+                    <div class="flex items-center gap-x-2  pr-6 cursor-pointer hover:scale-115 transition-transform">
+                        <img  src="assets/images/Info Square.png" alt="">
+                        <p class="text-[15px]">Help</p>
+                </div>
+            </div>
+            </section>
+
+            
+            <!-- Second Section -->
+            <section class="w-full lg:w-[83%] p-6">
+                <h1 class="text-2xl font-bold mb-8">Dashboard</h1>
+                <!-- First bloc -->
+                <div>
+                    <!-- First div -->
+                    <div class=" lg:flex border-b-1 border-gray-300">
+                        <div class="w-full lg:w-[60%] lg:border-r-1 border-gray-300">
+                            <div class="flex justify-between">
+                                <div class="space-y-2">
+                                    <p class="text-lg font-bold">Revenue</p>
+                                    <p class="text-2xl font-bold">IDR 7.852.000</p>
+                                    <img class="inline" src="assets/images/Arrow Up.png" alt="">
+                                    <p class="inline text-gray-500"><span class="text-green-500">2.1%</span> vs last week</p>
+                                    <p class="text-gray-500">Sales from 1-12 Dec 2020</p>
+                                </div>
+                                <div class="mr-4">
+                                    <p class="bg-indigo-100 text-indigo-600 px-2 py-1 rounded-lg transition ease-in-out delay-150 hover:translate-y-1 hover:scale-110 hover:bg-white duration-500 hover: ring-1 ring-indigo-500 cursor-pointer text-sm">View Report</p>
+                                </div>
+                            </div>
+                            <div>
+                                <canvas class="pr-2" id="myChart"></canvas>
+                            </div>
+                        </div>
+
+                        <!-- Second div -->
+                        <div class="w-full lg:w-[40%] px-2">
+                            <div class="flex justify-between">
+                                <div class="space-y-2">
+                                    <p class="text-lg font-bold">Order Time</p>
+                                    <p class="text-gray-500">From 1-6 Dec 2020</p>
+                                </div>
+                                <div>
+                                   <p class="bg-indigo-100 text-indigo-600 px-2 py-1 rounded-lg transition ease-in-out delay-150 hover:translate-y-1 hover:scale-110 hover:bg-white duration-500 hover: ring-1 ring-indigo-500 cursor-pointer text-sm">View Report</p>
+                              </div>
+                            </div>
+                            <div class="w-[60%] mx-24 my-12 ">
+                                <canvas  id="donut">
+                                
+                                    </script>
+                                </canvas>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <!-- Second div -->
+                     <div class="lg:flex">
+                    <!-- First bloc -->
+                    <div class="w-full border-b-1 lg:flex flex-col pb-60 lg:w-[30%]  py-6 lg:border-r-1 lg:border-b-0 border-gray-300">
+                        <div class="mb-2">
+                            <p class="text-lg font-bold">Your rating</p>
+                            <p class="text-[15px] text-gray-400">Lorem ipsum dolor sit amet constectur</p>
+                        </div>
+                        <div class="relative flex space-x-30 items-center mb-20">
+                            <canvas class="absolute z-3 -bottom-55 lg:left-1 lg:top-0 h-150 w-150" id="hygiene"></canvas>
+                            <canvas id="food" class="z-2 -bottom-55 -right-42 lg:left-30 lg:top-0 absolute h-150 w-150"></canvas>
+                            <canvas id="packaging" class="lg:top-15 top-15 right-20  lg:-left-10 absolute h-150 w-150"></canvas>
+                        </div>
+                    </div>
+
+                    <!-- Second bloc -->
+                    <div class="w-full border-b-1 lg:flex flex-col lg:w-[30%] py-6 lg:border-r-1 lg:border-b-0 border-gray-300">
+                        <div class="mb-8 lg:px-4">
+                            <p class="text-lg font-bold">Most Ordered Food</p>
+                            <p class="text-[15px] text-gray-400">Adipiscing elit, sed do eiusmod tempor</p>
+                        </div>
+                        <div class="flex flex-col gap-y-4 px-2 text-sm ">
+                            <div class="flex items-center justify-between py-2 border-b-1 border-gray-300" >
+                                <img class="animate-bounce" src="assets/images/Group 299 (4).png" alt="">
+                                <p class="-ml-8 font-bold">Fresh Salad Bowl</p>
+                                <p>IDR 45.000</p>
+                            </div>
+                            <div class="flex items-center justify-between py-2 border-b-1 border-gray-300" >
+                                <img class="animate-bounce" src="assets/images/Group 23.png" alt="">
+                                <p class="-ml-8 font-bold">Chicken Noodles</p>
+                                <p>IDR 75.000</p>
+                            </div>
+                             <div class="flex items-center justify-between py-2 border-b-1 border-gray-300" >
+                                <img class="animate-bounce" src="assets/images/Group 23 (1).png" alt="">
+                                <p class="-ml-10 font-bold">Smoothie Fruits</p>
+                                <p>IDR 45.000</p>
+                            </div>
+                             <div class="flex items-center justify-between py-2 border-b-1 border-gray-300" >
+                                <img class="animate-bounce" src="assets/images/Group 23 (2).png" alt="">
+                                <p class="-ml-4 font-bold">Hot Chicken Wings</p>
+                                <p>IDR 45.000</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Third bloc -->
+                    <div class="w-full py-4 lg:flex flex-col lg:p-6 lg:w-[40%]">
+                        <div class="flex justify-between mb-8">
+                            <div>
+                                <p class="text-lg font-bold">Order</p>
+                                <p class="text-2xl font-bold">2.568</p>
+                                <img class="inline" src="assets/images/Arrow Down.png" alt="">
+                                <p class="inline text-gray-500"><span class="text-red-500">2.1%</span> vs last week</p>
+                                <p class="text-gray-500">Sales from 1-6 Dec, 2020</p>
+                            </div>
+                            <div class="ml-18">
+                             <p class="bg-indigo-100 text-indigo-600 px-2 py-1 rounded-lg transition ease-in-out delay-150 hover:translate-y-1 hover:scale-110 hover:bg-white duration-500 hover: ring-1 ring-indigo-500 cursor-pointer text-sm">View Report</p>
+                            </div>
+                        </div>
+                        <div>
+                            <canvas id="lines" aria-label="chart" role="img">
+
+                            </canvas>
+                        </div>
+                    </div>
+                </div>
+
+                    
+
+                </div>
+
+
+
+
+            </section>
+         </main>
+
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+        <script src="script/script.js"></script>
+           
+    </body>
+</html>
